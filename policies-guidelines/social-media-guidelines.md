@@ -1,4 +1,4 @@
-# Social Media Guidelines
+# x402 Foundation Social Media Guidelines
 
 This document covers the social media guidelines for the use of the x402 Twitter channel and the x402 LinkedIn channels.
 ## x402 Foundation LinkedIn Handle

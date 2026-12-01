@@ -56,10 +56,10 @@ All case studies must demonstrate at least one tangible business impact of imple
 - **Project scope:** Implementations featured should utilize x402 specifications, SDKs, or official facilitators.
 ## Submission & Review Process
 The case study program follows a self-service partnership model. You bring the knowledge; we provide editorial support and guidance.
-- **Step 1 — Propose:** Submit your case study proposal via the x402 intake channel. Include the organization name, x402 transport/scheme used, and a 2–3 sentence summary of the story. We will let you know if your proposal is accepted.
+- **Step 1 — Propose:** [Submit your case study proposal via the x402 intake channel](https://form.asana.com/?k=NrY7ZxJqlTehM1xDaQ3DWw&d=9283783873717). Include the organization name, x402 transport/scheme used, and a 2–3 sentence summary of the story. We will let you know if your proposal is accepted.
 - **Step 2 — Draft:** Write your case study following these guidelines. 
 - **Step 3 — Review:** The x402 marketing team reviews for vendor neutrality, alignment with these guidelines, and grammatical quality. Highly technical pieces will require longer review time. If your submission doesn't meet the criteria, we'll provide specific feedback and you're welcome to resubmit.
 - **Step 4 — Approval:** The draft is shared with your communications, legal, and marketing teams as needed for sign-off.
 - **Step 5 — Publish & Promote:** Approved case studies are published on the x402 website and amplified across x402 channels, including newsletters, social media, and Slack.
 ### Questions? 
-Contact the x402 team for guidance, feedback, or to discuss your proposal before submitting.
+Contact the [x402 marketing team](mailto:marketing@x402.org) for guidance, feedback, or to discuss your proposal before submitting.
